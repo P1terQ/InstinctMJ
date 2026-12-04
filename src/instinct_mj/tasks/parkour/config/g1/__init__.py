@@ -11,8 +11,6 @@ from functools import partial
 from instinct_mj.tasks.registry import register_instinct_task
 
 from .agents.instinct_rl_amp_cfg import G1ParkourPPORunnerCfg
-from .agents.instinct_rl_belief_cfg import G1DepthBeliefRunnerCfg
-from .agents.instinct_rl_terrain_scan_cfg import G1TerrainScanRunnerCfg
 from .agents.instinct_rl_hybrid_cfg import (
     g1_parkour_aligned_blind_teacher_instinct_rl_cfg,
     g1_parkour_aligned_blind_teacher_shoe_instinct_rl_cfg,
@@ -424,30 +422,6 @@ register_instinct_task(
 
 
 register_instinct_task(
-    task_id="Instinct-Parkour-Depth-Belief-G1-v0",
-    env_cfg_factory=lambda: _depth_belief_env_cfg(play=False, shoe=True),
-    play_env_cfg_factory=lambda: _depth_belief_env_cfg(play=True, shoe=True),
-    instinct_rl_cfg_factory=G1DepthBeliefRunnerCfg,
-)
-
-
-register_instinct_task(
-    task_id="Instinct-Parkour-Depth-Belief-G1-Play-v0",
-    env_cfg_factory=lambda: _depth_belief_env_cfg(play=True, shoe=True),
-    play_env_cfg_factory=lambda: _depth_belief_env_cfg(play=True, shoe=True),
-    instinct_rl_cfg_factory=G1DepthBeliefRunnerCfg,
-)
-
-
-register_instinct_task(
-    task_id="Instinct-Parkour-Terrain-Scan-G1-v0",
-    env_cfg_factory=lambda: _terrain_scan_env_cfg(play=False, shoe=True),
-    play_env_cfg_factory=lambda: _terrain_scan_env_cfg(play=True, shoe=True),
-    instinct_rl_cfg_factory=G1TerrainScanRunnerCfg,
-)
-
-
-register_instinct_task(
     task_id="Instinct-Parkour-Target-Amp-G1-NoShoe-v0",
     env_cfg_factory=lambda: _parkour_amp_no_shoe_env_cfg(play=False),
     play_env_cfg_factory=lambda: _parkour_amp_no_shoe_env_cfg(play=True),
@@ -609,22 +583,6 @@ for _variant, _task_id in HYBRID_ABLATION_TASKS.items():
         instinct_rl_cfg_factory=partial(g1_parkour_hybrid_ablation_instinct_rl_cfg, _variant),
         runner_cls=HybridTeacherStudentRunner,
     )
-
-
-register_instinct_task(
-    task_id="Instinct-Parkour-Terrain-Scan-G1-NoShoe-v0",
-    env_cfg_factory=lambda: _terrain_scan_env_cfg(play=False, shoe=False),
-    play_env_cfg_factory=lambda: _terrain_scan_env_cfg(play=True, shoe=False),
-    instinct_rl_cfg_factory=_terrain_scan_no_shoe_rl_cfg,
-)
-
-
-register_instinct_task(
-    task_id="Instinct-Parkour-Terrain-Scan-G1-Play-v0",
-    env_cfg_factory=lambda: _terrain_scan_env_cfg(play=True, shoe=True),
-    play_env_cfg_factory=lambda: _terrain_scan_env_cfg(play=True, shoe=True),
-    instinct_rl_cfg_factory=G1TerrainScanRunnerCfg,
-)
 
 
 register_instinct_task(
