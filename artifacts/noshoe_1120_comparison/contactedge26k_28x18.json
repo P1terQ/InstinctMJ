@@ -1,0 +1,524 @@
+{
+  "checkpoint": "logs/instinct_rl/g1_parkour_no_shoe_edge_curriculum/2026-11-20_11-25-52_11-20-noshoe-stair-contact-edge/model_26000.pt",
+  "seed": 42,
+  "steps": 500,
+  "height_m": 0.18,
+  "tread_m": 0.28,
+  "terrains": {
+    "pyramid_stairs": {
+      "max_forward_m": [
+        3.412862777709961,
+        3.429989814758301,
+        3.397195339202881
+      ],
+      "minimum_goal_distance_m": [
+        0.21992550790309906,
+        0.24546357989311218,
+        0.2637568712234497
+      ],
+      "survived": [
+        true,
+        true,
+        true
+      ],
+      "touchdowns_left_right": [
+        [
+          11.0,
+          11.0
+        ],
+        [
+          10.0,
+          11.0
+        ],
+        [
+          12.0,
+          12.0
+        ]
+      ],
+      "alternating_same_surface_events": [
+        6.0,
+        6.0,
+        6.0
+      ],
+      "alternating_adjacent_height_events": [
+        10.0,
+        8.0,
+        12.0
+      ],
+      "mean_raw_costs": {
+        "foot_stumble": [
+          0.0020000000949949026,
+          0.0020000000949949026,
+          0.006000000052154064
+        ],
+        "feet_near_edge": [
+          0.01986100897192955,
+          0.02609945461153984,
+          0.057623233646154404
+        ],
+        "volume_points_penetration": [
+          0.011211413890123367,
+          0.00944291241466999,
+          0.021385010331869125
+        ],
+        "swing_min_clearance": [
+          5.268556560622528e-05,
+          8.833385800244287e-05,
+          0.00021832401398569345
+        ]
+      },
+      "termination": {
+        "time_out": [
+          false,
+          false,
+          false
+        ],
+        "terrain_out_bound": [
+          false,
+          false,
+          false
+        ],
+        "base_contact": [
+          false,
+          false,
+          false
+        ],
+        "bad_orientation": [
+          false,
+          false,
+          false
+        ],
+        "dataset_exhausted": [
+          false,
+          false,
+          false
+        ]
+      },
+      "contact_trials": [
+        {
+          "tread_contacts": [
+            {
+              "frame": 117,
+              "foot": 0,
+              "geom": 26,
+              "height_m": 1.079999988079071,
+              "edge_distance_m": 0.08182395935058595
+            },
+            {
+              "frame": 142,
+              "foot": 1,
+              "geom": 22,
+              "height_m": 0.9000000143051148,
+              "edge_distance_m": 0.06794275283813478
+            },
+            {
+              "frame": 169,
+              "foot": 0,
+              "geom": 18,
+              "height_m": 0.720000010728836,
+              "edge_distance_m": 0.07442630767822267
+            },
+            {
+              "frame": 194,
+              "foot": 1,
+              "geom": 14,
+              "height_m": 0.5400000071525574,
+              "edge_distance_m": 0.085828914642334
+            },
+            {
+              "frame": 215,
+              "foot": 0,
+              "geom": 10,
+              "height_m": 0.3600000035762787,
+              "edge_distance_m": 0.055634632110595716
+            },
+            {
+              "frame": 240,
+              "foot": 1,
+              "geom": 6,
+              "height_m": 0.18,
+              "edge_distance_m": 0.04622663497924806
+            }
+          ],
+          "riser_contact_starts": [],
+          "riser_contact_foot_frames": 0,
+          "stumble_frames": 1,
+          "stumble_with_riser_frames": 0,
+          "valid_frames": 500
+        },
+        {
+          "tread_contacts": [
+            {
+              "frame": 118,
+              "foot": 0,
+              "geom": 26,
+              "height_m": 1.079999988079071,
+              "edge_distance_m": 0.033259048461914076
+            },
+            {
+              "frame": 143,
+              "foot": 1,
+              "geom": 22,
+              "height_m": 0.9000000143051148,
+              "edge_distance_m": 0.07415355682373048
+            },
+            {
+              "frame": 169,
+              "foot": 0,
+              "geom": 18,
+              "height_m": 0.720000010728836,
+              "edge_distance_m": 0.07983030319213869
+            },
+            {
+              "frame": 196,
+              "foot": 1,
+              "geom": 14,
+              "height_m": 0.5400000071525574,
+              "edge_distance_m": 0.06256927490234376
+            },
+            {
+              "frame": 222,
+              "foot": 0,
+              "geom": 10,
+              "height_m": 0.3600000035762787,
+              "edge_distance_m": 0.08016218185424806
+            },
+            {
+              "frame": 248,
+              "foot": 1,
+              "geom": 6,
+              "height_m": 0.18,
+              "edge_distance_m": 0.02966798782348634
+            }
+          ],
+          "riser_contact_starts": [
+            [
+              225,
+              0
+            ]
+          ],
+          "riser_contact_foot_frames": 1,
+          "stumble_frames": 1,
+          "stumble_with_riser_frames": 1,
+          "valid_frames": 500
+        },
+        {
+          "tread_contacts": [
+            {
+              "frame": 110,
+              "foot": 0,
+              "geom": 55,
+              "height_m": 1.079999988079071,
+              "edge_distance_m": 0.07312263488769533
+            },
+            {
+              "frame": 135,
+              "foot": 1,
+              "geom": 51,
+              "height_m": 0.9000000143051148,
+              "edge_distance_m": 0.06197537422180177
+            },
+            {
+              "frame": 163,
+              "foot": 0,
+              "geom": 47,
+              "height_m": 0.720000010728836,
+              "edge_distance_m": 0.10398353576660158
+            },
+            {
+              "frame": 168,
+              "foot": 0,
+              "geom": 47,
+              "height_m": 0.720000010728836,
+              "edge_distance_m": 0.014952554702758802
+            },
+            {
+              "frame": 192,
+              "foot": 1,
+              "geom": 43,
+              "height_m": 0.5400000071525574,
+              "edge_distance_m": 0.05898751258850099
+            },
+            {
+              "frame": 218,
+              "foot": 0,
+              "geom": 39,
+              "height_m": 0.3600000035762787,
+              "edge_distance_m": 0.08185566902160646
+            },
+            {
+              "frame": 241,
+              "foot": 1,
+              "geom": 35,
+              "height_m": 0.18,
+              "edge_distance_m": 0.02383436203002931
+            }
+          ],
+          "riser_contact_starts": [
+            [
+              162,
+              0
+            ],
+            [
+              164,
+              0
+            ],
+            [
+              241,
+              0
+            ]
+          ],
+          "riser_contact_foot_frames": 3,
+          "stumble_frames": 3,
+          "stumble_with_riser_frames": 3,
+          "valid_frames": 500
+        }
+      ]
+    },
+    "pyramid_stairs_inv": {
+      "max_forward_m": [
+        3.391179084777832,
+        3.4221739768981934,
+        3.4784297943115234
+      ],
+      "minimum_goal_distance_m": [
+        0.27778658270835876,
+        0.2887282967567444,
+        0.2564651668071747
+      ],
+      "survived": [
+        true,
+        true,
+        true
+      ],
+      "touchdowns_left_right": [
+        [
+          11.0,
+          11.0
+        ],
+        [
+          10.0,
+          10.0
+        ],
+        [
+          9.0,
+          10.0
+        ]
+      ],
+      "alternating_same_surface_events": [
+        7.0,
+        6.0,
+        6.0
+      ],
+      "alternating_adjacent_height_events": [
+        9.0,
+        8.0,
+        8.0
+      ],
+      "mean_raw_costs": {
+        "foot_stumble": [
+          0.006000000052154064,
+          0.0,
+          0.0
+        ],
+        "feet_near_edge": [
+          0.027752721682190895,
+          0.032917849719524384,
+          0.010455798357725143
+        ],
+        "volume_points_penetration": [
+          0.014684000983834267,
+          0.022180678322911263,
+          0.0029146315064281225
+        ],
+        "swing_min_clearance": [
+          0.0005255076684989035,
+          9.969920029107016e-06,
+          0.00025999132776632905
+        ]
+      },
+      "termination": {
+        "time_out": [
+          false,
+          false,
+          false
+        ],
+        "terrain_out_bound": [
+          false,
+          false,
+          false
+        ],
+        "base_contact": [
+          false,
+          false,
+          false
+        ],
+        "bad_orientation": [
+          false,
+          false,
+          false
+        ],
+        "dataset_exhausted": [
+          false,
+          false,
+          false
+        ]
+      },
+      "contact_trials": [
+        {
+          "tread_contacts": [
+            {
+              "frame": 105,
+              "foot": 0,
+              "geom": 171,
+              "height_m": -1.079999957084656,
+              "edge_distance_m": 0.07308448791503908
+            },
+            {
+              "frame": 128,
+              "foot": 1,
+              "geom": 167,
+              "height_m": -0.9000000429153442,
+              "edge_distance_m": 0.04113925933837892
+            },
+            {
+              "frame": 151,
+              "foot": 0,
+              "geom": 163,
+              "height_m": -0.7200000095367431,
+              "edge_distance_m": 0.0557848358154297
+            },
+            {
+              "frame": 176,
+              "foot": 1,
+              "geom": 159,
+              "height_m": -0.5399999761581421,
+              "edge_distance_m": 0.03913177490234376
+            },
+            {
+              "frame": 202,
+              "foot": 0,
+              "geom": 155,
+              "height_m": -0.3600000023841858,
+              "edge_distance_m": 0.027041091918945326
+            },
+            {
+              "frame": 225,
+              "foot": 1,
+              "geom": 151,
+              "height_m": -0.18000002861022946,
+              "edge_distance_m": 0.01364292144775392
+            }
+          ],
+          "riser_contact_starts": [],
+          "riser_contact_foot_frames": 0,
+          "stumble_frames": 3,
+          "stumble_with_riser_frames": 0,
+          "valid_frames": 500
+        },
+        {
+          "tread_contacts": [
+            {
+              "frame": 104,
+              "foot": 0,
+              "geom": 113,
+              "height_m": -1.079999957084656,
+              "edge_distance_m": 0.043806209564209
+            },
+            {
+              "frame": 127,
+              "foot": 1,
+              "geom": 109,
+              "height_m": -0.9000000429153442,
+              "edge_distance_m": 0.03317893981933595
+            },
+            {
+              "frame": 149,
+              "foot": 0,
+              "geom": 105,
+              "height_m": -0.7200000095367431,
+              "edge_distance_m": 0.025573387145996107
+            },
+            {
+              "frame": 175,
+              "foot": 1,
+              "geom": 101,
+              "height_m": -0.5399999761581421,
+              "edge_distance_m": 0.04398216247558595
+            },
+            {
+              "frame": 198,
+              "foot": 0,
+              "geom": 97,
+              "height_m": -0.3600000023841858,
+              "edge_distance_m": 0.013288154602050795
+            },
+            {
+              "frame": 221,
+              "foot": 1,
+              "geom": 93,
+              "height_m": -0.18000002861022946,
+              "edge_distance_m": 0.017467155456542982
+            }
+          ],
+          "riser_contact_starts": [],
+          "riser_contact_foot_frames": 0,
+          "stumble_frames": 0,
+          "stumble_with_riser_frames": 0,
+          "valid_frames": 500
+        },
+        {
+          "tread_contacts": [
+            {
+              "frame": 107,
+              "foot": 0,
+              "geom": 113,
+              "height_m": -1.079999957084656,
+              "edge_distance_m": 0.01597274780273439
+            },
+            {
+              "frame": 132,
+              "foot": 1,
+              "geom": 109,
+              "height_m": -0.9000000429153442,
+              "edge_distance_m": 0.045645847320556654
+            },
+            {
+              "frame": 155,
+              "foot": 0,
+              "geom": 105,
+              "height_m": -0.7200000095367431,
+              "edge_distance_m": 0.03976167678833009
+            },
+            {
+              "frame": 180,
+              "foot": 1,
+              "geom": 101,
+              "height_m": -0.5399999761581421,
+              "edge_distance_m": 0.059194221496582045
+            },
+            {
+              "frame": 204,
+              "foot": 0,
+              "geom": 97,
+              "height_m": -0.3600000023841858,
+              "edge_distance_m": 0.02697147369384767
+            },
+            {
+              "frame": 229,
+              "foot": 1,
+              "geom": 93,
+              "height_m": -0.18000002861022946,
+              "edge_distance_m": 0.043184890747070326
+            }
+          ],
+          "riser_contact_starts": [],
+          "riser_contact_foot_frames": 0,
+          "stumble_frames": 0,
+          "stumble_with_riser_frames": 0,
+          "valid_frames": 500
+        }
+      ]
+    }
+  }
+}

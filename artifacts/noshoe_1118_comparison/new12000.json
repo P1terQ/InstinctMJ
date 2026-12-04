@@ -1,0 +1,189 @@
+{
+  "checkpoint": "logs/instinct_rl/g1_parkour_no_shoe_edge_curriculum/2026-11-18_22-39-10_11-18-noshoe-clearance-edge-penetration/model_12000.pt",
+  "seed": 42,
+  "steps": 500,
+  "height_m": 0.14,
+  "tread_m": 0.3,
+  "terrains": {
+    "pyramid_stairs": {
+      "max_forward_m": [
+        3.431490898132324,
+        3.4836788177490234,
+        3.6225080490112305
+      ],
+      "minimum_goal_distance_m": [
+        0.22304682433605194,
+        0.18647456169128418,
+        0.27519816160202026
+      ],
+      "survived": [
+        true,
+        true,
+        true
+      ],
+      "touchdowns_left_right": [
+        [
+          11.0,
+          13.0
+        ],
+        [
+          13.0,
+          13.0
+        ],
+        [
+          15.0,
+          22.0
+        ]
+      ],
+      "alternating_same_surface_events": [
+        13.0,
+        11.0,
+        20.0
+      ],
+      "alternating_adjacent_height_events": [
+        7.0,
+        6.0,
+        6.0
+      ],
+      "mean_raw_costs": {
+        "foot_stumble": [
+          0.006000000052154064,
+          0.0,
+          0.004000000189989805
+        ],
+        "feet_near_edge": [
+          0.01744385063648224,
+          0.03953292965888977,
+          0.05173596739768982
+        ],
+        "volume_points_penetration": [
+          0.0684148371219635,
+          0.12501643598079681,
+          0.13583466410636902
+        ],
+        "swing_min_clearance": [
+          0.0009495682897977531,
+          0.0022616395726799965,
+          0.0012354120844975114
+        ]
+      },
+      "termination": {
+        "time_out": [
+          false,
+          false,
+          false
+        ],
+        "terrain_out_bound": [
+          false,
+          false,
+          false
+        ],
+        "base_contact": [
+          false,
+          false,
+          false
+        ],
+        "bad_orientation": [
+          false,
+          false,
+          false
+        ],
+        "dataset_exhausted": [
+          false,
+          false,
+          false
+        ]
+      }
+    },
+    "pyramid_stairs_inv": {
+      "max_forward_m": [
+        3.4619150161743164,
+        3.4610939025878906,
+        3.560239791870117
+      ],
+      "minimum_goal_distance_m": [
+        0.18289147317409515,
+        0.22861960530281067,
+        0.17993396520614624
+      ],
+      "survived": [
+        true,
+        true,
+        true
+      ],
+      "touchdowns_left_right": [
+        [
+          14.0,
+          15.0
+        ],
+        [
+          14.0,
+          16.0
+        ],
+        [
+          12.0,
+          13.0
+        ]
+      ],
+      "alternating_same_surface_events": [
+        15.0,
+        12.0,
+        12.0
+      ],
+      "alternating_adjacent_height_events": [
+        6.0,
+        11.0,
+        7.0
+      ],
+      "mean_raw_costs": {
+        "foot_stumble": [
+          0.0,
+          0.0,
+          0.0020000000949949026
+        ],
+        "feet_near_edge": [
+          0.03584721311926842,
+          0.013320527039468288,
+          0.0318625271320343
+        ],
+        "volume_points_penetration": [
+          0.02919977903366089,
+          0.023710202425718307,
+          0.03344244509935379
+        ],
+        "swing_min_clearance": [
+          0.0001182418636744842,
+          1.4059275599720422e-05,
+          0.0005189204239286482
+        ]
+      },
+      "termination": {
+        "time_out": [
+          false,
+          false,
+          false
+        ],
+        "terrain_out_bound": [
+          false,
+          false,
+          false
+        ],
+        "base_contact": [
+          false,
+          false,
+          false
+        ],
+        "bad_orientation": [
+          false,
+          false,
+          false
+        ],
+        "dataset_exhausted": [
+          false,
+          false,
+          false
+        ]
+      }
+    }
+  }
+}
