@@ -254,3 +254,9 @@ register_instinct_task(
     instinct_rl_cfg_factory=my_instinct_rl_cfg,
 )
 ```
+
+## 中文快速入口
+
+本仓库用于 G1 depth parkour 训练。当前整理版保留基础 G1 Parkour、NoShoe、EdgeCurriculum、Ablate、StepRobust 和相关 hybrid/motion-shadowing 配置，不包含四足任务或已移除的 G1 belief/terrain-scan 任务。
+
+自训练 checkpoint：`checkpoints/g1_parkour_no_shoe_edge_curriculum_model_52000.pt`。该文件通过 Git LFS 管理，官方 Parkour 权重仍见本文的官方下载链接。
